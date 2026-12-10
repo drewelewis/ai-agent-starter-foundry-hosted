@@ -1,6 +1,6 @@
 # Math tutor Foundry hosted agent (Responses protocol).
 
-FROM python:3.11-slim@sha256:064f01707f2fc8b06bae86bb43875266c6e41bac7994e77ec5dc623c4a4d0545
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
 
 # Set working directory
 WORKDIR /app
